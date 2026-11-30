@@ -28,7 +28,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - With wWaypoints 0.9 and newer, the per-type default settings it no longer has are hidden instead of snapping back to Icon (#1428)
 - With Gnetum, HUDs draw above the vanilla HUD elements it caches, such as the chat and tab list, instead of under them
 - Category tabs are hidden when every setting in them is hidden
-- Settings that hold a list of objects keep their entries when the config loads again
+- Tree lists keep their entries when the config loads again
 - Fixed YAML config and HUD files (including those in shared profiles) being able to create arbitrary Java objects when loaded
 - API: `ShutdownEvent` is posted once when the client stops instead of every frame while FastQuit waits on the world save (#1429)
 
