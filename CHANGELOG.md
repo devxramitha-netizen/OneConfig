@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - With Hotwire installed, a Hotwire page turns mods off and on, adds them from Modrinth or a jar, and updates them while the game runs
 - API: `Hud.previewsBehindMenu` lets HUDs that only show now and then stay as they are in game behind the config menu and preview only in Edit HUD (#1423)
 - API: `oneconfig:config` entrypoints of mods that Hotwire adds or updates while the game runs are run as the mod starts
+- API: `TreeList.property` makes a list whose entries each have their own settings. Entries can be added, removed and dragged into a new order, and each one opens its settings on a page of its own. Search finds settings inside every entry
 - API: `subcategoryArgs` and `categoryArgs` metadata fill the `%s` placeholders in translated subcategory and category names
 
 ### Changed
