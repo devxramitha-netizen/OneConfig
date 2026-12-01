@@ -109,10 +109,6 @@ import org.polyfrost.oneconfig.internal.compat.ModMenuShimLoader;
 /*import kotlin.Unit;
 *///?}
 
-//? if wwaypoints_compat {
-import org.polyfrost.oneconfig.internal.compat.WWaypointsCompat;
-//?}
-
 
 public class OneConfig implements ClientModInitializer {
     public static final OneConfig INSTANCE = new OneConfig();
@@ -398,8 +394,6 @@ public class OneConfig implements ClientModInitializer {
                     FirmamentHudCompat.register();
                     //? if > 1.8.9
                     ArmorHudCompat.register();
-                    //? if wwaypoints_compat
-                    WWaypointsCompat.register();
                     ThemeRegistry.INSTANCE.loadFromConfig();
                     // names Hotwire's types, so it cannot be loaded without Hotwire
                     if (FabricLoader.getInstance().isModLoaded("hotwire")) HotwireLifecycle.register();
