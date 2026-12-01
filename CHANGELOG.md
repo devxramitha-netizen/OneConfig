@@ -5,6 +5,11 @@ All notable changes to OneConfig are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- The mod menu no longer closes with a rendering error when a mod made for an older OneConfig draws item icons, such as Mint
+
 ## [1.10.1] - 2026-12-01
 
 ### Fixed
